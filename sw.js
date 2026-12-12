@@ -1,8 +1,8 @@
 // Vite 在生产构建时替换版本与静态清单。存档完全独立于 Cache Storage。
 const ROOT = self.registration.scope
 const PREFIX = 'buckme-shell:' + ROOT + ':'
-const CACHE = PREFIX + '74d273f189fe6e6d'
-const FILES = ["assets/World-BecK7MEZ.css","assets/World-CJir48LX.js","assets/index-CBOodrEK.css","assets/index-vEmTnSg1.js","icons/app-180.png","icons/app-192.png","icons/app-512.png","index.html","ios.html","ios.webmanifest","manifest-en.webmanifest","manifest-frozen-en.webmanifest","manifest-frozen.webmanifest","manifest-full-en.webmanifest","manifest-full.webmanifest","manifest-gold-en.webmanifest","manifest-gold.webmanifest","manifest-premium-en.webmanifest","manifest-premium.webmanifest","manifest-silver-en.webmanifest","manifest-silver.webmanifest","manifest.webmanifest"].map(file => new URL(file, ROOT).href)
+const CACHE = PREFIX + '7b9be1f77a73ced2'
+const FILES = ["assets/World-BXLJDUmV.js","assets/World-CVelJ3oR.css","assets/index-CBOodrEK.css","assets/index-Cbd4huKU.js","icons/app-180.png","icons/app-192.png","icons/app-512.png","index.html","ios.html","ios.webmanifest","manifest-en.webmanifest","manifest-frozen-en.webmanifest","manifest-frozen.webmanifest","manifest-full-en.webmanifest","manifest-full.webmanifest","manifest-gold-en.webmanifest","manifest-gold.webmanifest","manifest-premium-en.webmanifest","manifest-premium.webmanifest","manifest-silver-en.webmanifest","manifest-silver.webmanifest","manifest.webmanifest"].map(file => new URL(file, ROOT).href)
 const IOS = new URL('ios.html', ROOT).href
 const ENTRY = new URL('index.html', ROOT).href
 
